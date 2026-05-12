@@ -12,7 +12,5 @@ Interactive tools  -> game systems, developer workflows, real-time UX
 Toolbox
 <p> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0f172a?style=for-the-badge&logo=cplusplus&logoColor=60a5fa" /> <img alt="C" src="https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=60a5fa" /> <img alt="Java" src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=60a5fa" /> <img alt="Python" src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=60a5fa" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=60a5fa" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=60a5fa" /> <img alt="Git" src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=60a5fa" /> <img alt="Databases" src="https://img.shields.io/badge/Databases-0f172a?style=for-the-badge&logo=postgresql&logoColor=60a5fa" /> </p>
 
-Connect
 I am open to internships, contract work, and conversations about AI systems, web engineering, developer tools, and interactive software.
 
-<p> <a href="https://srosas.netlify.app/">Portfolio</a> | <a href="https://www.linkedin.com/in/srosasg/">LinkedIn</a> | <a href="https://github.com/DevGhosty">GitHub</a> </p>
